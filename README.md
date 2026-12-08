@@ -157,13 +157,13 @@ docs/            captures (Gantt PNGs, logs, photos)
 
 ## Roadmap
 
-- [Done ] 01 - reproduce + measure the inversion (semaphore), toggle LED via DT
-- [Done ] 02 - fix with a mutex, measure the contrast
-- [ ] 03 - deadlock + fix
-- [ ] 04 - instrumentation + Gantt
-- [ ] ztest assertions in tests/concurrency
-- [ ] CI (GitHub Actions): build every app + run twister
-- [ ] README write-up with measured numbers and captures
+- [Done] 01 - reproduce + measure the inversion (semaphore), toggle LED via DT
+- [Done] 02 - fix with a mutex, measure the contrast
+- [Done] 03 - deadlock + fix
+- [Done] 04 - instrumentation + Gantt
+- [Done] ztest assertions in tests/concurrency (skill/syntax/CI pipeline practiced; full TDD coverage of this lab deliberately deferred - the discipline is applied end-to-end from day one on the next project)
+- [Done] CI (GitHub Actions): build every app + run twister
+- [Done] README write-up with measured numbers and captures
 
 ## License
 
