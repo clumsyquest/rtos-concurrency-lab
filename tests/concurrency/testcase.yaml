@@ -1,5 +1,9 @@
 tests:
   rtos_lab.concurrency:
     platform_allow:
-      - qemu_cortex_m3
-    tags: rtos ztest
+      - native_sim
+    tags:
+      - rtos
+      - ztest
+    integration_platforms:
+      - native_sim
