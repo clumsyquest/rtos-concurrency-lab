@@ -37,8 +37,12 @@ jobs:
       - name: Initialize Zephyr workspace
         run: |
           west init -m https://github.com/zephyrproject-rtos/zephyr \
-            --mr d1b8eec76bfd14058854245d09aa1e413e355c4a \
             $RUNNER_TEMP/zephyrproject
+
+          cd $RUNNER_TEMP/zephyrproject/zephyr
+
+          git fetch origin d1b8eec76bfd14058854245d09aa1e413e355c4a
+          git checkout d1b8eec76bfd14058854245d09aa1e413e355c4a
 
       - name: Update Zephyr modules
         run: |
