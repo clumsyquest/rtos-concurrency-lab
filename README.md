@@ -167,4 +167,4 @@ docs/            captures (Gantt PNGs, logs, photos)
 
 ## License
 
-MIT (or your choice).
+MIT
