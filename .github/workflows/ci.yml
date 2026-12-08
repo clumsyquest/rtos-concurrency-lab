@@ -54,6 +54,8 @@ jobs:
           pip install -r $RUNNER_TEMP/zephyrproject/zephyr/scripts/requirements.txt
 
       - name: Run Twister
+        env:
+          ZEPHYR_TOOLCHAIN_VARIANT: host/gnu
         run: |
           cd $RUNNER_TEMP/zephyrproject
           west twister -T $GITHUB_WORKSPACE/tests -p native_sim
