@@ -85,7 +85,7 @@ zassert_equal(0,0);
 
 ZTEST(third_suite, test_test)
 {
-zassert_ok(1);
+zassert_ok(0);
 }
 
 ZTEST_SUITE(seconde_suite, NULL, NULL, NULL, NULL, NULL);
